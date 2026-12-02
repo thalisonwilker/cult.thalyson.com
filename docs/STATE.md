@@ -8,13 +8,20 @@ alwaysApply: true
 
 > Memória de trabalho entre sessões. É volátil e atualizada a cada etapa do desenvolvimento.
 
-**Última atualização:** 2026-10-22 por Antigravity
+**Última atualização:** 2026-12-01 por Claude
 
 ## Em andamento / próximo passo
-- **Próximo passo:** Backlog e próximas evoluções da plataforma.
-- **Spec concluída recentemente:** [`specs/0017-dashboard-admin-spur-layout/`](../specs/0017-dashboard-admin-spur-layout/spec.md) — **Dashboard Administrativo no Modelo Spur (127.0.0.1:3001/admin)** concluído com 100% dos critérios de aceite (AC-1 a AC-6) e gates executáveis passando.
+- **Próximo passo:** Conferir o site publicado em `cult.thalyson.com` depois do deploy e começar os primeiros textos de cinema, arte e culinária (hoje as seções mostram "em breve").
+- **Spec concluída recentemente:** [`specs/0018-novo-template-cult/`](../specs/0018-novo-template-cult/spec.md) — **Novo template do CULT ("Da nossa terra, do nosso jeito")** concluído com os critérios AC-1 a AC-11 e gates executáveis passando.
 
 ## Decisões recentes
+- 2026-12-01: [0018-novo-template-cult](../specs/0018-novo-template-cult/spec.md) concluída. O site público troca a camada de apresentação pelo novo template (decisão em [ADR-0007](architecture/adr/0007-template-cult-da-nossa-terra.md)):
+  1. **Navegação por seções:** menu com ícones Font Awesome 6 que marca a seção atual (`aria-current`), menu do celular com "Você está aqui" e rio no cabeçalho com uma rabeta marajoara que anda conforme a rolagem, com o nome da seção escrito acima dela.
+  2. **Páginas de texto refeitas:** caminho de pão, capa, índice "Neste texto", fontes, compartilhar (copiar link e WhatsApp), "Texto anterior/Próximo texto", canonical e dados `Article`. As URLs `/{categoria}/{slug}/` não mudaram.
+  3. **Home em seções:** início, "Tá rolando por aqui", música, cinema, arte, culinária, cultura, sobre e últimas publicações com busca, filtro e páginas.
+  4. **Regras no domínio com testes:** `site-sections`, `toc`, `adjacent`, `post-filter` e `highlights`.
+  5. **Logo e foto:** logo de letras pintadas em `public/images/cult-logo.png` e foto do autor em `public/images/thalyson-barco.jpg`. O player de áudio da prévia foi removido (não há faixas); a seção de música é uma lista de estilos.
+  6. **Código antigo fora de uso:** `tokens.css`, `global.css`, `components.css`, `Header`, `Footer` e demais componentes do template anterior continuam no repositório, sem uso (os testes de identidade ainda os referenciam).
 - 2026-10-22: [0017-dashboard-admin-spur-layout](../specs/0017-dashboard-admin-spur-layout/spec.md) concluída com sucesso. Painel administrativo local reestruturado com a arquitetura de layout do template Spur:
   1. **Sidebar Escura Vertical (`#1b2432`):** Brand CULT Admin [DEV], navegação estruturada (Dashboard, Estatísticas, Publicações, Ideias, Editor e Ver Site) e botão hamburger retrátil na topbar.
   2. **Topbar Clara com Busca e Ações Rápidas:** Fundo `#ffffff`, pesquisa rápida integrada à tabela, sino com badge de alertas editoriais (vagas abertas na Home, rascunhos pendentes) e avatar de perfil.

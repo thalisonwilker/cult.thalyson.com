@@ -33,6 +33,7 @@ alwaysApply: false
   - [ADR-0004: Design System Editorial em Vanilla CSS](architecture/adr/0004-design-system-vanilla-css-editorial.md)
   - [ADR-0005: Infraestrutura e Deploy com Docker no Fly.io](architecture/adr/0005-infra-docker-flyio.md)
   - [ADR-0006: Migração para Next.js](architecture/adr/0006-migracao-nextjs.md)
+  - [ADR-0007: Template "Da nossa terra, do nosso jeito"](architecture/adr/0007-template-cult-da-nossa-terra.md)
 
 ## 🛠️ Engenharia — como construímos
 - **Testes e quality gates** → [engineering/TESTING.md](engineering/TESTING.md)
@@ -47,7 +48,8 @@ alwaysApply: false
 - [`specs/0003-portal-cultura-paraense/`](../specs/0003-portal-cultura-paraense/spec.md) — Portal & Home da Cultura Paraense e Belém (implementada)
 - [`specs/0015-migracao-nextjs/`](../specs/0015-migracao-nextjs/spec.md) — Migração para Next.js App Router e static export no GitHub Pages (implementada)
 - [`specs/0016-dashboard-admin-local/`](../specs/0016-dashboard-admin-local/spec.md) — Dashboard Administrativo Local (127.0.0.1:3001) para métricas e gestão de acervo (implementada)
-- [`specs/0017-dashboard-admin-spur-layout/`](../specs/0017-dashboard-admin-spur-layout/spec.md) — Dashboard Administrativo no Modelo Spur (ativa)
+- [`specs/0017-dashboard-admin-spur-layout/`](../specs/0017-dashboard-admin-spur-layout/spec.md) — Dashboard Administrativo no Modelo Spur (implementada)
+- [`specs/0018-novo-template-cult/`](../specs/0018-novo-template-cult/spec.md) — Novo template do CULT: navegação por seções, rio com rabeta e páginas de texto refeitas (implementada)
 
 ## 📖 Linguagem & convenções
 - **Glossário** (linguagem ubíqua) → [glossary.md](glossary.md)
